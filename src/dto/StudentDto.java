@@ -1,6 +1,6 @@
 package dto;
 
-//METHANA THAMAYI STUDENT KENEKGE WISTHARA THINNE
+//METHANA THAMAYI STUDENT KENEKGE WISTHARA THINNE === STUDENT Template eka (Blue Print eka )
 public class StudentDto {
     private String id;
     private String name;

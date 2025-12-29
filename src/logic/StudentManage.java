@@ -1,34 +1,130 @@
 package logic;
 
 import dto.StudentDto;
+import java.util.Scanner;
 
 public class StudentManage {
-    public static  StudentDto[]  stdentArray = new StudentDto[0];
-    public static String addStudent(StudentDto student) {
-        //BEFORE ADD STUDENT - There need to grow The array
-        stdentArray =  arrayGrow(); //Here Assign the New array returned ...  that for the Old array
 
-        //now Here Can  add the student for the array last index...
-        stdentArray[stdentArray.length-1] = student; //Last Index get By length-1
+    public static StudentDto[] stdentArray = new StudentDto[0];
+
+    public static String addStudent(StudentDto student) {
+        stdentArray = arrayGrow();
+        stdentArray[stdentArray.length - 1] = student;
         return "Student Added Successfully!...";
     }
 
     private static StudentDto[] arrayGrow() {
-        //Need to create the Temp Array With +1 Length have (NEW ARRAY)
         StudentDto[] temp = new StudentDto[stdentArray.length + 1];
-
-        //NEED TO COPPY CURRENT VALUES TO New Array
-        for (int i = 0; i < stdentArray.length; i++) { //HERE Iterate the Length of old array
-            temp[i] = stdentArray[i]; //Here Add the Items Old array To New One
+        for (int i = 0; i < stdentArray.length; i++) {
+            temp[i] = stdentArray[i];
         }
-
-        return temp; //Here Returning the New Array
+        return temp;
     }
 
-    public static void updateStudent(){}
-    public static void deleteStudent(){}
-    public static void viewAllStudents(){}
-    public static void serchStudentByName(){}
+    public static void updateStudent() {
+        if (stdentArray.length == 0) {
+            System.out.println("No Students Available");
+            return;
+        }
 
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter Student Id : ");
+        String id = input.next();
 
+        for (StudentDto student : stdentArray) {
+            if (student.getId().equals(id)) {
+                System.out.print("Enter New Name : ");
+                student.setName(input.next());
+
+                System.out.print("Enter New Grade : ");
+                student.setGrade(input.nextInt());
+
+                System.out.println("Student Updated Successfully!");
+                return;
+            }
+        }
+
+        System.out.println("Student Not Found!");
+    }
+
+    public static void deleteStudent() {
+        if (stdentArray.length == 0) {
+            System.out.println("No Students Available");
+            return;
+        }
+
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter Student Id : ");
+        String id = input.next();
+
+        int index = -1;
+        for (int i = 0; i < stdentArray.length; i++) {
+            if (stdentArray[i].getId().equals(id)) {
+                index = i;
+                break;
+            }
+        }
+
+        if (index == -1) {
+            System.out.println("Student Not Found!");
+            return;
+        }
+
+        StudentDto[] temp = new StudentDto[stdentArray.length - 1];
+        int j = 0;
+        for (int i = 0; i < stdentArray.length; i++) {
+            if (i != index) {
+                temp[j++] = stdentArray[i];
+            }
+        }
+
+        stdentArray = temp;
+        System.out.println("Student Deleted Successfully!");
+    }
+
+    public static void viewAllStudents() {
+        System.out.println("====================================");
+        System.out.println("\tStudents");
+        System.out.println("====================================");
+
+        int count = 0;
+        for (StudentDto student : stdentArray) {
+            count++;
+            System.out.println(
+                    "Student Id : " + student.getId()
+                            + " | Name : " + student.getName()
+                            + " | Grade : " + student.getGrade()
+            );
+        }
+
+        System.out.println("The Total Student Count is " + count);
+        System.out.println("==================================");
+    }
+
+    public static void searchStudentByName() {
+        if (stdentArray.length == 0) {
+            System.out.println("No Students Available");
+            return;
+        }
+
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter Student Name to Search : ");
+        String name = input.next();
+
+        boolean found = false;
+        for (StudentDto student : stdentArray) {
+            if (student.getName().equalsIgnoreCase(name)) {
+                System.out.println(
+                        "Student Id : " + student.getId()
+                                + " | Name : " + student.getName()
+                                + " | Grade : " + student.getGrade()
+                );
+                found = true;
+            }
+        }
+
+        if (!found) {
+            System.out.println("Student Not Found!");
+        }
+    }
 }

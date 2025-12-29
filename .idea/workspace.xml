@@ -5,15 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5efb597b-ed3f-46ff-bde4-d0529dc670a2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/dto/StudentDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/logic/StudentManage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/dto/SubjectDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/dto/TeacherDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic/SubjectManage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic/TeacherManage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module/Login.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module/Student.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module/Subject.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module/Teacher.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Service/StudentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/dto/StudentDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/dto/StudentDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/logic/StudentManage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/logic/StudentManage.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,26 +41,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Login.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.StudentService.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/MI Computers/OneDrive/Documents/IJSE Documents/First Semester Repeet/SELF/PRF/SchoolManagementSystem/School-Management-System/src/Main.java",
-    "settings.editor.selected.configurable": "configurable.group.appearance",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Login.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentService.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/MI Computers/OneDrive/Documents/IJSE Documents/First Semester Repeet/SELF/PRF/SchoolManagementSystem/School-Management-System/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -79,11 +78,16 @@
       <updated>1766768179486</updated>
       <workItem from="1766768180824" duration="5761000" />
       <workItem from="1766815913152" duration="1805000" />
-      <workItem from="1766918165774" duration="12180000" />
+      <workItem from="1766918165774" duration="20298000" />
+      <workItem from="1767003831695" duration="3029000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
